@@ -10,7 +10,8 @@ Here, you will be looking at the detailed documentation and implementation of th
 
 4: [The Front-end](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/The-Frontend)
 
-A Visual Walk-through
+5: [A Visual Walk-through](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/A-Visual-walkthrough)
+
 Future Enhancements
 Appendix A: Error Documentation
 Appendix B: Software Installation
