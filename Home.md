@@ -2,7 +2,7 @@
 
 Here, you will be looking at the detailed documentation and implementation of the project. I won't recommend that you sit for long hours to just read every detail just so that you don't miss them. I have condensed the explanation and made them to the point for easy understanding. The following are the contents of the project:
 
-1: [Intrduction](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Introduction)
+1: [Introduction](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Introduction)
 
 2: [Underlying Architecture](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Underlying-Architecture)
 
@@ -14,5 +14,6 @@ Here, you will be looking at the detailed documentation and implementation of th
 
 6:[Future Enhancement](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Future-Enhancements)
 
-Appendix A: Error Documentation
-Appendix B: Software Installation
+[Appendix A: Error Documentation](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Appendix-A:-Error-Documentation-(Possible-sources-of-error))
+
+
