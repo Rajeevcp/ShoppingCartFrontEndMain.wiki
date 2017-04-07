@@ -1,0 +1,7 @@
+# E-Commerce web app for a Electronic Shop
+
+Gone are those days where customers go to distant shopping outlets and purchase products. Also gone are those difficulties endured when searching for the certain product when it is not available in other shopping outlet(s) or even in that country. This has been solved by the very concept of E-Commerce web applications. Now, Users can sit at home or their workplace and purchase products online. This reduces risks of travelling all by themselves and customer satisfaction by means of use-and-moneyback guarantees.
+
+The so called web app project entitled: 'Alfred's flower shop' , is a one of its kind web application that enables users to buy flower products by browsing them from a list of existing products. An application like this can also include key features like viewing various products in "brand-wise" or a "price-wise" sorted manner.
+
+This project incorporates the implementation of Security, CRUD operations, Virtual Shopping cart, and a Guided Web-flow. These will be seen in the source code implementation and in the visual walkthrough in the coming pages.
