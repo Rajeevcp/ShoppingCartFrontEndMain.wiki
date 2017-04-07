@@ -1,0 +1,31 @@
+# The Model, View and Controller (MVC)
+
+The MVC (Model, View and Controller) is a software architecture design pattern that deals with the flow of control in the web application softwares. The Model part contains the basic POJO (Plain old Java Objects) classes or entities that contains the attributes. They can be used to configure the same attributes at the database in the back-end. The View part contains the .html or .jsp files that displays the user interface and the visual operations that goes on in the front-end. The Controller is the part of the architecture that does the real work of processing the data and performing certain tasks by means of the request mapping annotations that gets manipulated on the URI of the web browser. The same is also done at the DAO (Data Access Object) in coordination with the controller logic's part of the project.
+
+The frameworks used here at the back-end are the Spring and Hibernate frameworks. They facilitate the work of the architectural pattern discussed above. The packages and the classes in a project are organized in that fashion, by virtue of the annotations and request mappings used from these frameworks.
+
+# Modules of the project
+
+The project is developed from a series of modules. The same listed here make the use of the above mentioned frameworks. Here are the prominent ones mentioned below:
+
+# 1. CRUD operations
+
+The CRUD operations (Create, Run, Update and Delete) are the tasks performed on the database. In the traditional way of maintenance and updation, they are manually done at the back-end via database. Here, the user can work on these operations by means of a User interface on the .jsp or .html files. The controller and the DAO parts will take care of the transactions and other operations.
+
+# 2. Security
+
+The security refers to the controlled access of the webpages unless the user is logged in and uses the services. This is done with the help of Spring framework and the web pages are created for the Login and Registration pages for the user's web account purposes.
+
+# 3. Multipart file
+
+The multipart file concept allows us to upload and download files from and to our computer respectively, on the web page. In this project, the concept focuses on the .jpg images to be uploaded and displayed. The concept proves useful for the admin of the portal site.
+
+# 4. Virtual shopping cart
+
+The shopping cart is just an implementation of one's own logic by means of any algorithm that is desired to perform that operation onto adding the products in a certain relation of that database. It joins together the product's ID, name and the cost to be considered and is in-turn mapped to other relations that links them together. From there, the user can proceed to the check-out process to make a final purchase of the products.
+
+# 5. Guided Web-flows
+
+This is where the user is taken to another series of web-pages that guides them to finalize his purchase along with the address details to where the products are to delivered. A receipt and a thanking confirmation is displayed after having done the purchase. There exists other states and scenarios where the user would quit the check-out process, or continue shopping or even warn the user if the cart is empty. The web-flow can also make its arrangement for validation purposes as well. This is the significance of the web-flow process.
+
+The next two chapters deals with the details of the in-depth architecture at the front-end and back-end.
