@@ -16,5 +16,4 @@ Here, you will be looking at the detailed documentation and implementation of th
 
 7: [Appendix A: Error Documentation](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Appendix-A:-Error-Documentation-(Possible-sources-of-error))
 
-[https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Appendix-B:-Software-Installation](Appendix B: Software Installation)
-8: -Appendix-B:-Software-Installation
+8: [Appendix B: Software Installation](https://github.com/Rajeevcp/ShoppingCartFrontEndMain/wiki/Appendix-B:-Software-Installation)
