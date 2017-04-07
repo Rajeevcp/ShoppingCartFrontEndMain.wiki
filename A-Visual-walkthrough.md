@@ -3,3 +3,5 @@ Here we are... Let's take a virtual tour of this project and see what happens in
 # Customer
 
 As you enter the localhost address in the web browser, this is the landing page of the portal site. Upon clicking on the link is where we enter the home page.
+
+
