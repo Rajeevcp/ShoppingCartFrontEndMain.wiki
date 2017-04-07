@@ -1,0 +1,11 @@
+A project is not complete unless we have estimated all kinds of possibilities to hack into the created project's system. There are more than just a dozen ways to modify a project in its entirety. Here are list of enhancements which I thought to apply if they were bound to work just fine.
+
+1:**Private chatroom:** One that invloves a real-time conversation between single users, especially for users who wish to purchase products and talk to the salesperson via online customer service
+
+2:**Client Profiles:** To view in-depth details of the users online on an E-Commerce website, especially for Admins
+
+3:**To load and display the user profile images and comments in the product review and chatrooms:** By displaying the user or client avatars along side their names in a chatroom and in a blog
+
+4:**Communication Alerts:** To send alerts and messages through SMS on cellphones and E-mails for purchase, cart initiation and billing purposes.
+
+5:**Security for usernames and passwords:** In case of forgotten passwords, it can be made even more secure via communication on SMS and E-Mail confirmations. This can also apply for those users, who get their accounts hacked and need to go through a detailed verification process on the website.
